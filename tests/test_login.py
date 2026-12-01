@@ -91,3 +91,10 @@ def test_login(page):
 
        expect(page).to_have_url("https://www.saucedemo.com/cart.html")
        expect(page.locator(".cart_list")).to_have_count(1)
+
+       expect(page.locator(".inventory_item_name")).to_have_text("Sauce Labs Backpack")
+       page.get_by_role("button", name = "Checkout").click()
+    
+
+
+
