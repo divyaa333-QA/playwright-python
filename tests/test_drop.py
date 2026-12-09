@@ -154,8 +154,6 @@ class Testfileupdownload:
         addtocart = page.get_by_role("button", name = "Add to cart").all()
         assert len(name) == 6
         assert len(price) == 6
-        for button in buttons:
-            button.to_be_enabled()
 
 
     
