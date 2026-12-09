@@ -3,7 +3,7 @@ import random
 from playwright.sync_api import Page, expect
 class Testdropdown:
     def test_dropd(self, page: Page):
-        page.goto("https://the-internet.herokuapp.com/dropdown?utm_source=chatgpt.com")
+        page.goto("https://the-internet.herokuapp.com/dropdown")
         page.locator("#dropdown").select_option("Option 1")
         expect(page.locator("#dropdown")).to_have_value("1")
 
@@ -105,7 +105,7 @@ class Testfileupdownload:
 
 
     def test_filedownload(self, page:Page):
-        page.goto("https://the-internet.herokuapp.com/download?utm_source=chatgpt.com")
+        page.goto("https://the-internet.herokuapp.com/download")
         with page.expect_download() as download_info:
              page.locator("a", has_text="journey.txt").click()
         download = download_info.value 
@@ -126,7 +126,7 @@ class Testfileupdownload:
 
 
 
-    def test_product_sorting(page):
+    def test_product_sorting(self,page):
         page.goto("https://www.saucedemo.com/?utm_source=chatgpt.com")
         page.get_by_placeholder("Username").fill("standard_user")
         page.get_by_placeholder("Password").fill("secret_sauce")

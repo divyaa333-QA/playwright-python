@@ -1,9 +1,9 @@
 from playwright.sync_api import Page, expect
 class TestProdSearch:
     def test_search_product(self, page: Page):
-        page.goto("https://automationexercise.com/?utm_source=chatgpt.com")
-        page.get_by_role("link", name = "Products").click()
-        page.get_by_role("link", name="Products").click()
+        page.goto("https://automationexercise.com/products")
+
+        page.get_by_placeholder("Search Product").fill("Blue Top")
 
         print("Current URL:", page.url)
         print("Page title:", page.title())

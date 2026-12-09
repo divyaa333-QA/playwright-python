@@ -20,7 +20,7 @@ def test_excel(page: Page, TC_ID, Username, Password, Expected):
     print(f"Username: {Username}")
     print(f"PAssword: {Password}")
 
-    page.goto("https://the-internet.herokuapp.com/login?utm_source=chatgpt.com")
+    page.goto("https://the-internet.herokuapp.com/login")
     page.locator("#username").fill(Username)
     page.locator("#password").fill(Password)
     page.get_by_role("button", name = "Login").click()
