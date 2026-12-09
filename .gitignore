@@ -1,0 +1,18 @@
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environment
+.venv/
+
+# Authentication data
+auth.json
+
+# Generated test files
+logs/
+reports/
+test-results/
+playwright-report/
+trace.zip

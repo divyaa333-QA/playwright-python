@@ -94,6 +94,25 @@ def test_login(page):
 
        expect(page.locator(".inventory_item_name")).to_have_text("Sauce Labs Backpack")
        page.get_by_role("button", name = "Checkout").click()
+
+
+        page.goto("https://www.saucedemo.com/")
+        page.get_by_placeholder("Username").fill("standard_user")
+        page.get_by_placeholder("Password").fill("wrong_password")
+        page.get_by_role("button", name = "Login").click()
+        expect(page).to_have_url("https://www.saucedemo.com/")
+        expect(page.get_by_text("Epic sadface: Username and password do not match any user in this service")).to_be_visible()
+
+
+        page.goto("https://www.saucedemo.com/")
+    
+        page.get_by_role("button", name = "Login").click()
+        expect(page.get_by_text("Epic sadface: Username is required")).to_be_visible()
+
+
+       
+
+
     
 
 

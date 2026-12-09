@@ -1,0 +1,17 @@
+
+{
+    "valid_username": "tomsmith",
+    "valid_password": "SuperSecretPassword!",
+    "negative_login_cases": [
+        {
+            "username": "wronguser",
+            "password": "SuperSecretPassword!",
+            "expected_message": "Your username is invalid!"
+        },
+        {
+            "username": "tomsmith",
+            "password": "wrongpassword",
+            "expected_message": "Your password is invalid!"
+        }
+    ]
+}

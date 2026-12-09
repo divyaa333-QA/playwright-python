@@ -1,0 +1,19 @@
+[
+    {
+        "from_city": "Paris",
+        "to_city": "London"
+    },
+    {
+        "from_city": "Boston",
+        "to_city": "Rome"
+    },
+    {
+        "from_city": "Mexico City",
+        "to_city": "Berlin"
+    },
+    {
+        "from_city": "Portland",
+        "to_city": "Dublin"
+    }
+
+]
